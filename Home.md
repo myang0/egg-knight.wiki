@@ -1,1 +1,6 @@
-Welcome to the iat410 wiki!
+Welcome to the WienerWorks' IAT 410 E102 wiki!
+
+Team Blogs:
+[Catelyn Sue](https://github.com/myang0/iat410/wiki/Catelyn-Sue)
+[Karson Nguyen](https://github.com/myang0/iat410/wiki/Karson-Nguyen)
+[Matthew Yang](https://github.com/myang0/iat410/wiki/Matthew-Yang)
