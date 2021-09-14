@@ -1,4 +1,4 @@
-# September 13 2021
+# September 15 2021
 ## Team Progress 
 Since the start of the class, Wienerworks has been working on figuring out what type of game to make and what elements we want to incorporate. We settled on making a breakfast themed medieval fantasy roguelike action game. It's based on IAT 313 animation which was made by our sister group, The Seggsmen, titled [The Egg Knight & The Dame](https://www.youtube.com/watch?v=Zy3-tuKQxtk). 
 
