@@ -8,6 +8,8 @@ In the past week, our team has been working on ideation for the game we will be 
 
 As the past week was mostly ideation, I spent my time brainstorming possible features and game mechanics we would incorporate into our project. I thought of some combat mechanics such as different player abilities/attacks, as well as weapon upgrades. I also thought of other mechanics such as passive items which boost the player, the shop where players can buy items, and the reward system.
 
+![Artifacts](https://cdn.discordapp.com/attachments/643930861414121507/887924045381767188/Capture.PNG)
+
 Aside from brainstorming, I collaborated with my team to work on the game proposal. The sections I was primarily responsible for were the ones relating to game mechanics and elements.
 
 ## Reflection
