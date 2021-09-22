@@ -3,3 +3,4 @@ Welcome to my blog!
 Individual journals:
 
 [September 15, 2021](https://github.com/myang0/iat410/wiki/Matthew-Yang-Weekly-Journal:-Sept.-15,-2021)
+[September 22, 2021](https://github.com/myang0/iat410/wiki/Matthew-Yang-Weekly-Journal:-Sept.-22,-2021)
