@@ -1,6 +1,6 @@
 # September 22 2021
 ### Team Progress
-This week has been mostly brainstorming. We've been fleshing out the nitty gritty details of our game, such as mechanics, upgrades/items, and level generation. Compared to last week, we have considerably a lot more ideas and content to work with. And ideas that were still unclear have had a chance to solidify. We've had 1 meetings this week on Sunday.
+This week has been mostly brainstorming. We've been fleshing out the nitty gritty details of our game, such as mechanics, upgrades/items, and level generation. Compared to last week, we have considerably a lot more ideas and content to work with. And ideas that were still unclear have had a chance to solidify. We've had 1 meeting this week on Sunday.
 
 ### My Contributions
 For this week, I've unloaded a massive barrage of ideas onto the drawing board. Mechanics I did not really get involved with too much, however I did come up with many ideas for items and upgrades (about 30 of them) which are quite quality ideas if I do say so myself. In addition to that, I took the liberty of drawing out some stage layouts for the first level. I figured that with a concrete floor plan, it would help me later when it comes to implementing the actual level/stage system in Unity.
