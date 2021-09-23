@@ -3,9 +3,10 @@
 This week our group just did more brainstorming for different upgrades and their effects, buffs, map features, etc. We just tried to flesh out our concepts and make the game mechanics more interesting and involved with the food theme.
 
 ## My contributions
-This week I didn't make any new art, but I started exploring more options for art direction and bookmarking more references. For example, I looked into different ways I could animate the whisk weapon to resemble real life, and how fork could upgrade into a stronger form.
+This week I didn't make any new art, but I started exploring more options for art direction and bookmarking more references for different kinds of weapons we could add. For example, I looked into different ways I could animate the whisk weapon to resemble real life, and how fork could upgrade into a stronger form.
+![](https://media.discordapp.net/attachments/885593107251466322/889355513098289152/barbecue-utensils-icons-vector-id613679194.png)
 ![](https://media.discordapp.net/attachments/885593107251466322/889365907871248394/611l6CYUnL.png)
-![](https://media.discordapp.net/attachments/885593107251466322/889365907871248394/611l6CYUnL.png)
+![](https://media.discordapp.net/attachments/885593107251466322/889365938556764160/Manual-Egg-Beater-Semi-automatic-Mixer-Cooking-Stainless-Steel-Whisk-for-Cooking-Cream-Stirring-Kitc.png)
 ![](https://media.discordapp.net/attachments/885593107251466322/889354246762410065/f4zQGf0XrTGdM1-YdEB822c_t2pkYlSIB3dpy3Q9OMsLWXc54B5YnFd_DN6X1Ws53Z2S6HVNYGpJheu-1MJb3N0i98dHQsUzVqYj.png)
 
 I bought and downloaded Aseprite to explore pixel art animation, but I'll probably stick with my regular illustration style in Procreate.
