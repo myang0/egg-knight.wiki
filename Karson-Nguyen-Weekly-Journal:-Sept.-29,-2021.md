@@ -1,0 +1,9 @@
+# September 29 2021
+### Team Progress
+We've met up three times this week as the GDD is a rather large assignment, so it had to be broken up into several segments. We managed to make good progress with good cooperation, so overall our team progress for this week has been quite well. 
+
+### My Contributions
+This week, I mainly contributed by being the one to setup the Figma and Google Docs for the GDD related materials. The bulk of the initial writing for the GDD was written by me and I also made some of the visuals for the Perspective and Interaction Models for the Primary Gameplay Mode. In addition to that, I also built the functional flowboard (with the exception of the images in it) and also outlined the main points for our narrative flowboard. Overall, the initial organization and getting the GDD started was my contribution. Afterwards, I left it to my teammates to fill in the rest of the gaps in the GDD, such as the majority of the visuals, as well as certain concepts and proofreading. 
+
+### Reflection
+This week has been rather well. Our team has been working together well and deadlines are not an issue. The division of labour was also done without any problems and everyone has contributed their share fairly. We held three meetings which occurred on time and had no disputes. I don't believe that there is any improvement that could have been made regarding our work process for this week. If we maintain our current velocity, it is likely that future weeks will end up being quite successful as well. Even despite the fact that we are a 3 person team, we have yet to run into any issues. Which hopefully will remain the case as the term progresses. The only things we have to look forward to for the next weeks are the actual development of the game as well as the finalized art assets. Other than that, it looks good to me.
