@@ -4,10 +4,14 @@ This week our group fleshed out what kinds of attacks we have and how they would
 
 ## My contributions
 This week I spent almost all my contribution time drawing the concept artworks and visuals for the GDD. The current screens have imperfect layout of walls and obstruction assets because it was done through eyeballing the rough location, and I also did not have distributing and alignment tools in Procreate (which I worked out of) compared to Photoshop or ClipStudio Paint that I will work out of for higher fidelity refining of visual assets.
-Additionally, I also spent some time thinking about HUD placement and where would be the best place to put certain aspects of our ingame UI as seen here:
+
+Additionally, I also spent some time thinking about HUD placement and where would be the best place to put certain aspects of our ingame UI as seen here on the pause menu:
 ![](https://media.discordapp.net/attachments/886827049631768607/891940229370507274/Untitled_Artwork.jpg?width=1057&height=595)
 ![](https://media.discordapp.net/attachments/886827049631768607/891921604064448522/Untitled_Artwork.jpg?width=1057&height=595)
-![](https://media.discordapp.net/attachments/886827049631768607/891940229370507274/Untitled_Artwork.jpg?width=1057&height=595)
+![](https://media.discordapp.net/attachments/886827049631768607/892627857900179476/Untitled_Artwork.jpg?width=1057&height=595)
+
+and also on the Primary Game Mode UI (health bar, current equipped weapon, money):
+![](https://media.discordapp.net/attachments/886827049631768607/891940145283080252/Untitled_Artwork.jpg?width=1057&height=595)
 ![](https://media.discordapp.net/attachments/886827049631768607/891935446727286824/Untitled_Artwork.jpg?width=1057&height=595)
 
 Here is an example of the Stage Intro splash art that I made for our first stage, THe Forgotten Forest:
@@ -25,8 +29,14 @@ Here are some maps with enemies and NPCs etc:
 ![](https://media.discordapp.net/attachments/886827049631768607/892924387647455282/Forest_S1.jpg?width=1057&height=595)
 ![](https://media.discordapp.net/attachments/886827049631768607/892924969435136080/Forest_S1.jpg?width=1057&height=595)
 
-I also made some modifications to the faces of Sir Loin and Lady Eggna to make Sir Loin look more brave and motivated, and for Lady Eggna to 
-![](https://media.discordapp.net/attachments/886827049631768607/892959411994234880/image0.png?width=964&height=673)
+I also made some modifications the designs of some characters. I changed the faces of Sir Loin and Lady Eggna to make Sir Loin look more brave and motivated, and for Lady Eggna to 
+![](https://media.discordapp.net/attachments/886827049631768607/892663281888673802/Desert_S2.png?width=1057&height=595)
+![](https://media.discordapp.net/attachments/886827049631768607/892665553339162624/Desert_S2.png?width=1057&height=595)
+Old art:
+![](https://media.discordapp.net/attachments/886827049631768607/892963409543434301/unknown.png?width=902&height=673)
+
+Here is the new vs. old Bishop Bacon:
+![](https://media.discordapp.net/attachments/886827049631768607/891916785270521876/image0.png?width=964&height=673) ![](https://media.discordapp.net/attachments/886827049631768607/892964508153307176/unknown.png)
 
 ## Reflection
 Since
