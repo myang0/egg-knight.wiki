@@ -1,0 +1,25 @@
+# September 15, 2021
+## Team Progress
+This week our group fleshed out what kinds of attacks we have and how they would look. We also further developed the story narrative and set up the flowboard so that the game events make sense, and to make clear the reasoning for the motivations of Sir Loin's actions and quest.
+
+## My contributions
+This week I spent almost all my contribution time drawing the concept artworks and visuals for the GDD. The current screens have imperfect layout of walls and obstruction assets because it was done through eyeballing the rough location, and I also did not have distributing and alignment tools in Procreate (which I worked out of) compared to Photoshop or ClipStudio Paint that I will work out of for higher fidelity refining of visual assets.
+
+Most time was spent duplicating the tree asset for the Forgotten Forest rooms so I did not have time to create the wall assets for the Wild Wheats and Castle Seggs.
+Here are some layout of just the map itself:
+![](https://media.discordapp.net/attachments/886827049631768607/892635532125929543/Untitled_Artwork.jpg?width=1057&height=595)
+![](https://media.discordapp.net/attachments/886827049631768607/892635609858994196/Untitled_Artwork.jpg?width=1057&height=595)
+![](https://media.discordapp.net/attachments/886827049631768607/892635793435279390/Untitled_Artwork.jpg?width=1057&height=595)
+
+Here are some maps with enemies and NPCs etc:
+![](https://media.discordapp.net/attachments/886827049631768607/892605118896308224/Untitled_Artwork.jpg?width=1057&height=595)
+![](https://media.discordapp.net/attachments/886827049631768607/892562862650839121/Untitled_Artwork.jpg?width=1057&height=595)
+
+![](https://media.discordapp.net/attachments/886827049631768607/892924387647455282/Forest_S1.jpg?width=1057&height=595)
+![](https://media.discordapp.net/attachments/886827049631768607/892924969435136080/Forest_S1.jpg?width=1057&height=595)
+
+I also made some modifications to the faces of Sir Loin and Lady Eggna to make Sir Loin look more brave and motivated, and for Lady Eggna to 
+![](https://media.discordapp.net/attachments/886827049631768607/892959411994234880/image0.png?width=964&height=673)
+
+## Reflection
+Since
