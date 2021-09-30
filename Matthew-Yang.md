@@ -1,3 +1,5 @@
+![banner.jpg](https://cdn.discordapp.com/attachments/886827049631768607/892946493026230324/Untitled_Artwork.jpg)
+
 Welcome to my blog!
 
 Individual journals:
