@@ -4,7 +4,7 @@ Individual Blog Posts:
 
 * [Week 1 - SEP 15 2021](https://github.com/myang0/iat410/wiki/Catelyn-Sue-Weekly-Blog-%7C-Sep-15-2021)
 * [Week 2 - SEP 22 2021](https://github.com/myang0/iat410/wiki/Catelyn-Sue-Weekly-Blog-%7C-Sep-22-2021)
-* [Week 3 - SEP 22 2021](https://github.com/myang0/iat410/wiki/Catelyn-Sue-Weekly-Blog-%7C-Sep-29-2021)
+* [Week 3 - SEP 29 2021](https://github.com/myang0/iat410/wiki/Catelyn-Sue-Weekly-Blog-%7C-Sep-29-2021)
 * [Week 4 - OCT 06 2021]
 * [Week 6 - OCT 13 2021]
 * [Week 5 - OCT 20 2021]
