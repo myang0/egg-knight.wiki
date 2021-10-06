@@ -10,4 +10,4 @@ For the last week, our team started development on our game. Our work was split 
 
 ## Next Week
 
-For the next week, we plan on implementing more features for the entities, such as animation-based attacks, as well as combining both aspects of game flow and entities to create a fully playable game. Additionally, more visual assets will be made, specifically for the entities as they are using placeholders at the moment. If we have time, we will start development on items and upgrades for the player.
+For the next week, we plan on implementing more features for the entities, such as animation-based attacks, as well as combining both aspects of game flow and entities to create a fully playable game. Additionally, more visual assets will be made, specifically for the entities as they are using placeholders at the moment. If we have time, we will start development on items and upgrades for the player. Additionally, we plan on gathering playtesters who can help us answer questions we have about our game.
