@@ -1,0 +1,11 @@
+# September 29 2021
+### Team Progress
+This week, we've made excellent progress as per usual, or at least that's how it seems. We split the work among the three of us rather fairly I think. Although we've not yet held any meetings this week because most of the work we've assigned to each other are not *that* dependent on each other's work. We do keep everyone in the team up to date with our individual progress through daily reports in our chats of course.
+
+### My Contributions
+My contributions for this week mainly consist of creating the Level and Stage management system in Unity. I have created most of the stages for the first level. The only one I have not completed yet are the special stages (e.g. Shop, Rest area, Sir Racha's grave). We have 14 stages readied for the first level (excluding the spawn, boss, and special stages). Each of the stages have been outfitted with enemy spawnpoints which allow for configurations (e.g. how many enemies to spawn, how many waves of enemies), including difficulty modifiers as well. Prefabs were created for various things such as enemy spawnpoints, stage entrances, stage exits, enemies (although they're currently just dummy enemies at the moment).
+![Level 1](https://cdn.discordapp.com/attachments/886827049631768607/895409562532872202/10-06-21_13h-37m-12s-Unity.png)
+![Example Stage](https://cdn.discordapp.com/attachments/886827049631768607/895409571005366332/10-06-21_13h-37m-04s-Unity.png)
+
+### Reflection
+Superb progress so far! Although art assets is taking a little while due to Catelyn being rather occupied at the moment. For now, I have created placeholder art assets which are shown in the screenshots above. Most of the level and stage work is complete. Matthew is handling the player and enemy interactions, and I think he has good progress well. I've made the code to be modular and ready to integrate with Matthew's once he is done, so I think we're doing very well. Since we're doing really well, I'm not sure what we could improve in. I suppose the only thing that stands out is, it would be nice to have more art assets (e.g. animations) available during our development. However, other than that I am quite pleased and hope that we continue our efforts.
