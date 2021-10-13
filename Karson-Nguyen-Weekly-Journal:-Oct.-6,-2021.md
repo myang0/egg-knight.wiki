@@ -1,4 +1,4 @@
-# September 29 2021
+# October 06 2021
 ### Team Progress
 This week, we've made excellent progress as per usual, or at least that's how it seems. We split the work among the three of us rather fairly I think. Although we've not yet held any meetings this week because most of the work we've assigned to each other are not *that* dependent on each other's work. We do keep everyone in the team up to date with our individual progress through daily reports in our chats of course.
 
