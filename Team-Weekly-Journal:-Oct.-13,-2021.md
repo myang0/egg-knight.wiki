@@ -14,4 +14,4 @@ Along with development, we were able to commence playtesting for our game. All 3
 
 ## This Week
 
-This week, we will continue to develop our game, working towards the alpha code. Catelyn is working hard on creating assets and animations for our team to use, which we hope to implement into our game soon. Other changes we have planned for either next week or the following weeks include the shop, passive items, weapon upgrades, more enemies, more player attacks, and the boss fight for level 1.
+This week, we will continue to develop our game, working towards the alpha code. Of course, we plan on addressing the feedback we had received while playtesting as soon as possible. Catelyn is working hard on creating assets and animations for our team to use, which we hope to implement into our game soon. Other changes we have planned for either next week or the following weeks include the shop, passive items, weapon upgrades, more enemies, more player attacks, and the boss fight for level 1.
