@@ -10,6 +10,8 @@ Unfortunately, I became sick this week, rendering me unable to do any work on Fr
 
 For development, I was able to get melee attacks working. I added a package that helps with adding colliders for each frame of an animation, which helped significantly with implementing melee attacks. We have an animation for a knife swing, and it is rotated in the direction of the mouse once the player performs a left-click. At the moment, only the knife attack is implemented, but there will be more variety soon. I also improved the roll ability, by disabling collisions while the roll is in effect, and adding a configurable cooldown to it as well.
 
+![ss](https://cdn.discordapp.com/attachments/643930861414121507/897977266552848404/Capture.PNG)
+
 Aside from development, I helped out with playtesting. I was able to facilitate a playtesting session and recorded the results after. Once the session was complete, I helped contribute to the updated version of our GDD.
 
 ## Reflection
