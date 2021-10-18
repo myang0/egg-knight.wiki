@@ -8,7 +8,7 @@ This week I once again flip flopped between different software to make our game 
 ![](https://cdn.discordapp.com/attachments/886827049631768607/897405411035078656/Untitled_Artwork.png)
 ![](https://media.discordapp.net/attachments/886827049631768607/897671377820213288/tree_fix_2.png)
 ![](https://media.discordapp.net/attachments/886827049631768607/897417746495729716/unknown.png?width=720&height=515)
-![](https://media.discordapp.net/attachments/886827049631768607/897671377820213288/tree_fix_2.png)
+![](https://cdn.discordapp.com/attachments/886827049631768607/897397218414305310/unknown.png)
 ![](https://media.discordapp.net/attachments/886827049631768607/897398390298660874/unknown.png)
 ![](https://cdn.discordapp.com/attachments/886827049631768607/897418526992773140/Untitled_Artwork_1_2.gif)
 ![](https://media.discordapp.net/attachments/886827049631768607/897409222705307648/image0.png?width=720&height=503)
