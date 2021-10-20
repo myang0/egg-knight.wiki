@@ -1,0 +1,9 @@
+# October 13 2021
+### Team Progress
+This is first week of working on the Alpha prototype, and many of us have other assignments which are due first, so there hasn't been much progress as of yet. However, meaningful changes and updates for our game are still being made and everyone is still contributing to the development effort.
+
+### My Contributions
+Although I have not done that much work on the game this week, I was able to find some time to work on the enemy AI. Previously in the first playable prototype, enemies would move in a direct path towards the player. This would cause enemies to be stuck in walls if there was a wall separating the player and the enemy. I implemented an enemy pathing AI using A* in order to make our enemies appear somewhat intelligent. However, our level layout and colliders of enemies didn't go very well together when the A* pathfinding was added in. As a result, I had to tweak some of the levels as well as enemy prefabs to better integrate the pathfinding AI. It thankfully all worked out in the end though.
+
+### Reflection
+So as stated previously, not a whole lot of time was allocated to working on our game this week, but we still managed to pump out some changes. For next week, I would like to begin implementing finite state machines for the enemies in order to continue building upon their AI. Also, the use of finite state machines would aid in animation states as well, so that is another addition that I am expecting to implement. To put it short, more enemy AI work is scheduled. Based on our time's internal timeline, I think we are making good progress as long as well ramp up our productivity and manage to allocate more time to the project in the upcoming 2 weeks. 
