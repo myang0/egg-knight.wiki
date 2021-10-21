@@ -1,4 +1,4 @@
-# October 13, 2021
+# October 20, 2021
 ## Team Progress
 This week our group improved the enemy AI and pathfinding. Many passive items were implemented into the game which I think will enhance the gameplay for the player's experience greatly.
 
