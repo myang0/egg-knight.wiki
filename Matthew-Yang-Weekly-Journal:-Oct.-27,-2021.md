@@ -11,12 +11,12 @@ Same as the week before, my contributions for last week consisted of a collectio
 1. Implemented the spoon weapon; a wide, slow attack that deals blunt damage
 2. Added the strawberry enemy which will be found on level 1. The strawberry is a slow, ranged enemy that when provoked, shoots projectiles at equal intervals which alternate in cardinal and ordinal directions
 3. Implemented new types of passive items, being:
-  * Yolk Upgrades - items that improve the yolk projectiles that Sir Loin can shoot. Some examples are Smart Yolk, which causes projectiles to home in on the nearest enemy, or Leghorn's Shot, which causes you to shoot 3 projectiles instead of 1.
-  * Sir Racha's Cursed Armaments - items that improve a certain aspect of Sir Loin, while a detriment to another aspect. An example is a torn cape that doubles movement speed while decreasing max health
+    * Yolk Upgrades - items that improve the yolk projectiles that Sir Loin can shoot. Some examples are Smart Yolk, which causes projectiles to home in on the nearest enemy, or Leghorn's Shot, which causes you to shoot 3 projectiles instead of 1.
+    * Sir Racha's Cursed Armaments - items that improve a certain aspect of Sir Loin, while a detriment to another aspect. An example is a torn cape that doubles movement speed while decreasing max health
 4. Started implementation of the UI. This includes:
-  * Health indicator for player
-  * Indicator showing how much money player has
-  * Popups telling the player information on passive items they pick up
+    * Health indicator for player
+    * Indicator showing how much money player has
+    * Popups telling the player information on passive items they pick up
 
 ## Reflection
 
