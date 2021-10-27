@@ -1,4 +1,4 @@
-# October 13 2021
+# October 20 2021
 ### Team Progress
 This is first week of working on the Alpha prototype, and many of us have other assignments which are due first, so there hasn't been much progress as of yet. However, meaningful changes and updates for our game are still being made and everyone is still contributing to the development effort.
 
