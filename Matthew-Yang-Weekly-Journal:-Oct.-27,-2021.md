@@ -18,6 +18,8 @@ Same as the week before, my contributions for last week consisted of a collectio
     * Indicator showing how much money player has
     * Popups telling the player information on passive items they pick up
 
+![strawberry](https://cdn.discordapp.com/attachments/643930861414121507/903057797187534868/strawberry.PNG)
+
 ## Reflection
 
 While I am very happy with our progress in the last week, I still worry about the due date for the alpha code. We haven't even started on the boss fight yet, and we still have to complete other deliverables such as documents, presentations, and playtesting for this project. I am still confident that we'll be able to finish by next week, but it will require an incredible amount of work.
