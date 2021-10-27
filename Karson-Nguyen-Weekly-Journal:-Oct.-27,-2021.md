@@ -1,0 +1,9 @@
+# October 27 2021
+### Team Progress
+Our progress has been relatively steady and we are gradually completing our goals. Art assets are flowing in as we develop/rework features to improve the gameplay of our game. Overall, we should more or less be able to be ready for the Alpha code milestone when time comes. Everyone has been delivering their contributions on time as per our internal discussions.
+
+### My Contributions
+This week, my major contributions include the development of Finite State Machines for our enemies, graphical fixes, tutorial implementation, special stage & dialogue implementation, and level revamping. Our non-boss enemies are divided into melee and ranged enemies, which each use a different Finite State Machine. Melee enemies chase after the player and enter an attack state when in range, while ranged enemies chase after the player and attack when in range, then fleeing while their attack is on cooldown. Graphical fixes just include some clipping issues. I implemented the Fungus dialogue package which is used in our tutorial/intro, as well as in our special stages (Eggtonio's Travelling Bazaar, Sir Racha's Grave, and the Campfire/Rest stage). After that, I reworked the levels to make progression and pathing more obvious, while improving on our design of the pacing and beats.
+
+### Reflection
+This week included many changes which should greatly improve our game compared to its previous state. The work left to complete would be completing the art assets, implementing the boss, implementing the weapon combo system, and adding a simple start game/end game menu. After that, we should have a rather complete Alpha, although some aspects would still be missing (e.g. not all upgrades/power-ups are implemented, introduction dialogues, and the rest of the 2 levels of course). However, I think this week has been great and assuming that we keep up our pace, our Alpha code should be in a presentable state soon. 
