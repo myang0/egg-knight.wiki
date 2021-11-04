@@ -1,6 +1,6 @@
 # October 27, 2021
 ## Team Progress
-This past week, our team kept developing our game by adding in new enemy AI for pathfinding, updating player movement and visual assets, as well as adding in passive items that could make the gameplay more enriching.
+This week our team made good progress on the game. We added in the tutorial, shop, and rest (healing) areas, and added in more weapons for the player and enemy types. I've been making animations more consistently now.
 
 ## My contributions
 This week I animated a bunch of sprites for weapons and enemies.
