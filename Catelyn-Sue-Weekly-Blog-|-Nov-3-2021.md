@@ -3,7 +3,7 @@
 This week our team finished our alpha prototype and conducted many playtesting sessions. We have fully implemented the entire first level including the tutorial, all leading-up stages and the boss battle. We also finished our revised GDD, level design document and playtesting report for our 8 sessions. We got a lot of feedback that we will incorporate into our next iterations.
 
 ## My contributions
-This week I animated a bunch of sprites for weapons and enemies.
+This week I individually ran 3 playtestings sessions, and also ran 2 more with my group. I animated a bunch of sprites for weapons for brigand broccoli.
 
 Standing still raspberry shooting state
 ![](https://cdn.discordapp.com/attachments/886827049631768607/903416512432443462/raspberry_hop_3_2.gif)
