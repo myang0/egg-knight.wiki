@@ -6,4 +6,4 @@ Following the submission of our alpha code, our team then shifted priorities to 
 
 ## This Week
 
-The development of our game will continue this week, as expected. Karson will continue to implement the layout and flow of levels 2 and 3, while Matthew will continue to implement the new enemies and bosses. Catelyn will work on visual assets such as animations for the new enemies, as well as new animations for player attacks as we revamp our combat system.
+The development of our game will continue this week, as expected. Karson will continue to implement the layout and flow of levels 2 and 3, while Matthew will continue to implement the new enemies and bosses. Catelyn will work on visual assets such as animations for the new enemies, as well as new animations for player attacks as we revamp our combat system. These assets will promptly be implemented into the game as soon as they are complete.
