@@ -14,4 +14,5 @@ Individual journals:
 [November 3, 2021](https://github.com/myang0/iat410/wiki/Matthew-Yang-Weekly-Journal:-Nov.-3,-2021)<br>
 [November 10, 2021](https://github.com/myang0/iat410/wiki/Matthew-Yang-Weekly-Journal:-Nov.-10,-2021)<br>
 [November 17, 2021](https://github.com/myang0/iat410/wiki/Matthew-Yang-Weekly-Journal:-Nov.-17,-2021)<br>
-[November 24, 2021](https://github.com/myang0/iat410/wiki/Matthew-Yang-Weekly-Journal:-Nov.-24,-2021)
+[November 24, 2021](https://github.com/myang0/iat410/wiki/Matthew-Yang-Weekly-Journal:-Nov.-24,-2021)<br>
+[December 1, 2021](https://github.com/myang0/iat410/wiki/Matthew-Yang-Weekly-Journal:-Dec.-1,-2021)
